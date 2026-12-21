@@ -1,0 +1,396 @@
+/* .hurricane-regular {
+  font-family: "Hurricane", cursive;
+  font-weight: 400;
+  font-style: normal;
+} */
+
+
+@font-face {
+    font-family: "Buhari";
+    src: url('../font/Hurricane-Regular.ttf');
+}
+/* ==============================
+   BLVCKOUT FOOTER
+================================ */
+
+.blvckout-footer {
+    background: #080808;
+    color: #ffffff;
+    padding: 75px 0 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Brand */
+
+.footer-logo {
+    color: #ffffff;
+    font-size: 35px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.footer-logo span {
+    color: #888888;
+}
+
+.footer-tagline {
+    color: #aaaaaa;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.footer-description {
+    color: #999999;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 330px;
+    margin-top: 20px;
+}
+
+/* Social icons */
+
+.footer-socials {
+    display: flex;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.footer-socials a {
+    color: #ffffff;
+    font-size: 19px;
+    transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #888888;
+    transform: translateY(-4px);
+}
+
+/* Footer links */
+
+.footer-links h5 {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 14px;
+}
+
+.footer-links ul li a {
+    color: #999999;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #ffffff;
+    padding-left: 5px;
+}
+
+/* Newsletter */
+
+.footer-newsletter {
+    border-top: 1px solid #292929;
+    border-bottom: 1px solid #292929;
+    padding: 40px 0;
+    margin-top: 55px;
+}
+
+.footer-newsletter h4 {
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.footer-newsletter p {
+    color: #999999;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.newsletter-form {
+    display: flex;
+    width: 100%;
+    border: 1px solid #444444;
+}
+
+.newsletter-form input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 15px;
+    color: #ffffff;
+    font-size: 13px;
+}
+
+.newsletter-form input::placeholder {
+    color: #888888;
+}
+
+.newsletter-form button {
+    background: #ffffff;
+    color: #000000;
+    border: none;
+    padding: 0 22px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.newsletter-form button:hover {
+    background: #cccccc;
+}
+
+/* Footer bottom */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 25px;
+}
+
+.footer-bottom p {
+    color: #777777;
+    font-size: 11px;
+    margin: 0;
+}
+
+.footer-bottom-tagline {
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+.carousel img {
+    height: 500px;
+    object-fit: cover;
+}
+/* .carousel-caption {
+    background-color: #00000077;
+    padding: 20px;
+    text-align: left;
+    right: auto;
+    left: 10%;
+    bottom: 30%;
+    border-radius: 10PX;
+    
+    height: 120px;
+} */
+/* .carousel-caption h1{
+  /* font-family: "Hurricane", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3rem; */
+  /* font-family: Buhari;
+  color: gold; */
+
+/* } */
+
+#preloader {
+    position: static;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    left: 0%;
+    top: 0%;
+}
+
+
+
+#preloader img {
+    width: 180px;
+    max-width: 55%;
+    height: auto;
+    object-fit: contain;
+    animation: logoPulse 1.8s ease-in-out infinite;
+}
+
+#preloader img{
+    height: 70px;
+}
+@keyframes logoPulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+    50% {
+        transform: scale(1.06);
+        opacity: 1;
+    }
+}
+
+@keyframes loading {
+    from { left: -40%; }
+    to { left: 100%; }
+}
+
+/* =========================
+   BLVCKOUT HERO SLIDER
+========================= */
+
+#carouselExampleCaptions .carousel-item {
+  position: relative;
+  height: 75vh;
+  min-height: 420px;
+  max-height: 750px;
+  overflow: hidden;
+}
+
+#carouselExampleCaptions .carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Dark overlay for readable text */
+#carouselExampleCaptions .carousel-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.75),
+    rgba(0, 0, 0, 0.15)
+  );
+}
+
+/* Text content */
+#carouselExampleCaptions .slide-content {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  bottom: auto;
+  left: 10%;
+  right: auto;
+  transform: translateY(-50%);
+  text-align: left;
+  width: 80%;
+  max-width: 650px;
+  padding: 0;
+}
+
+.slide-content h1 {
+  font-size: clamp(32px, 5vw, 65px);
+  font-weight: 900;
+  letter-spacing: 2px;
+  line-height: 1.1;
+  margin-bottom: 18px;
+  color: #fff;
+  font-family: Buhari;
+}
+
+.slide-content p {
+  font-size: clamp(14px, 2vw, 20px);
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+/* Shop buttons */
+.slide-btn {
+  display: inline-block;
+  background: #fff;
+  color: #000;
+  padding: 15px 32px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-decoration: none;
+  border: 1px solid #fff;
+  transition: 0.3s ease;
+}
+
+.slide-btn:hover {
+  background: transparent;
+  color: #fff;
+}
+.slide-content {
+    background-color: #00000046;
+    padding: 30px !important;
+    border-radius: 5px;
+}
+/* Mobile responsiveness */
+@media (max-width: 767px) {
+  #carouselExampleCaptions .carousel-item {
+    height: 55vh;
+    min-height: 380px;
+  }
+
+  #carouselExampleCaptions .slide-content {
+    left: 7%;
+    width: 86%;
+  }
+
+  .slide-content h1 {
+    font-size: 32px;
+  }
+
+  .slide-content p {
+    font-size: 14px;
+  }
+
+  .slide-btn {
+    padding: 12px 22px;
+    font-size: 11px;
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+
+    .blvckout-footer {
+        padding: 50px 0 20px;
+    }
+
+    .footer-brand {
+        margin-bottom: 10px;
+    }
+
+    .footer-links h5 {
+        margin-bottom: 18px;
+    }
+
+    .footer-newsletter {
+        margin-top: 35px;
+        padding: 30px 0;
+    }
+
+    .footer-newsletter h4 {
+        font-size: 15px;
+    }
+
+    .newsletter-form button {
+        padding: 0 12px;
+        font-size: 10px;
+    }
+
+    .newsletter-form input {
+        padding: 12px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
