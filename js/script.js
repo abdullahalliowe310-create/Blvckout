@@ -9,3 +9,16 @@
       alert("Thanks for joining the BLVCKOUT community!");
       this.reset();
     });
+
+    window.addEventListener("load", function () {
+    const preloader = document.getElementById("preloader");
+
+    setTimeout(function () {
+        preloader.classList.add("hide");
+
+        setTimeout(function () {
+            preloader.remove();
+        }, 700);
+
+    }, 3000);
+});
